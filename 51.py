@@ -1,0 +1,1 @@
+print("Sum of 51 to 100 numbers is ",sum(range(51,101)))
